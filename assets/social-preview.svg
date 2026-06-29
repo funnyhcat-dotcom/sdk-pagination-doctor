@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="sdk-pagination-doctor social preview">
+  <rect width="1280" height="640" fill="#312e81"/>
+  <rect x="76" y="86" width="1128" height="468" rx="36" fill="#020617" stroke="#818cf8" stroke-width="4"/>
+  <text x="125" y="210" fill="#eef2ff" font-family="ui-monospace, Menlo, monospace" font-size="58" font-weight="700">sdk-pagination-doctor</text>
+  <text x="125" y="295" fill="#c7d2fe" font-family="system-ui" font-size="34">Make SDK pagination docs impossible to misuse.</text>
+  <text x="125" y="382" fill="#f8fafc" font-family="ui-monospace, Menlo, monospace" font-size="30">cursor • auto-pagination • iterators • resume • memory</text>
+  <rect x="125" y="430" width="455" height="62" rx="14" fill="#818cf8"/>
+  <text x="150" y="471" fill="#1e1b4b" font-family="ui-monospace, Menlo, monospace" font-size="28" font-weight="700">npx sdk-pagination-doctor</text>
+</svg>

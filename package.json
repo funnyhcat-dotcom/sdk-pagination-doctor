@@ -1,0 +1,21 @@
+{
+  "name": "sdk-pagination-doctor",
+  "version": "0.1.0",
+  "description": "CLI checker for SDK pagination documentation quality.",
+  "type": "module",
+  "bin": {
+    "sdk-pagination-doctor": "bin/sdk-pagination-doctor.js"
+  },
+  "scripts": {
+    "check": "node --test && node bin/sdk-pagination-doctor.js examples/good.md --min-score 85 && node bin/sdk-pagination-doctor.js examples/bad.md --min-score 90 --expect-fail",
+    "test": "node --test"
+  },
+  "keywords": ["sdk", "pagination", "cursor", "iterator", "documentation", "developer-experience", "cli"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "files": ["bin/", "src/", "examples/", "docs/", "assets/", "README.md", "LICENSE", "CHANGELOG.md"],
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/sdk-pagination-doctor.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/sdk-pagination-doctor/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/sdk-pagination-doctor#readme"
+}
